@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurante Beira-Rio</title>
+<meta name="claude:search" content="Site de exemplo de um restaurante fictício de comida amazônica. O visitante escolhe pratos no cardápio, vê o total e monta o pedido para enviar pelo WhatsApp. Visual verde-petróleo e amarelo tucupi, com ilustração de peixe no prato.">
+<meta name="description" content="Peixe na brasa e comida regional. Monte seu pedido e envie pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--rio:#07443f;--tuc:#ffc21a;--urucum:#d9381e;--ink:#10241f;--bg:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:400 clamp(32px,5vw,52px)/1.05 Caprasimo,Georgia,serif;margin:0 0 16px;text-wrap:balance}h3{margin:0;font-size:18px}p{margin:0 0 16px;max-width:60ch}
+.in{max-width:1180px;margin:auto;padding:0 20px}.band{padding:clamp(48px,7vw,88px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:8px;background:var(--urucum);color:#fff;font:700 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid #2b8cff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--rio);color:#fff;position:sticky;top:0;z-index:5}header .in{display:flex;align-items:center;gap:22px;min-height:64px}
+header b{font:400 22px Caprasimo,serif;margin-right:auto}header a{color:#fff;text-decoration:none;font-weight:600;padding:12px 0}@media(max-width:560px){header a.x{display:none}}
+</style>
+<header><div class="in"><b>Beira-Rio</b><a href="#cardapio">Cardápio</a><a class="x" href="#casa">A casa</a><a href="#visite">Visite</a></div></header>
+<style>
+.hero{background:var(--tuc)}.hero .in{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:24px;padding-block:36px}.hero svg{width:100%;display:block}.hero p{font-size:18px}
+@media(max-width:700px){.hero .in{grid-template-columns:1fr;padding-block:32px 20px}.hero svg{max-width:420px;margin:auto}}
+</style>
+<section class="hero"><div class="in"><div><h1>Peixe na brasa, farinha na mesa</h1><p>Tambaqui, pirarucu e jaraqui preparados na hora. Coma aqui ou peça pelo WhatsApp.</p><a class="btn" href="#cardapio">Montar meu pedido</a></div>
+<svg viewBox="0 0 560 440" role="img" aria-label="Peixe assado em um prato, com limão e folhas">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e08a35"/><stop offset="1" stop-color="#a94a1c"/></linearGradient></defs>
+<ellipse cx="292" cy="246" rx="252" ry="176" fill="#d99b00"/><ellipse cx="280" cy="226" rx="252" ry="176" fill="#07443f"/><ellipse cx="280" cy="220" rx="236" ry="162" fill="#fff"/><ellipse cx="280" cy="222" rx="188" ry="122" fill="#eef3ee"/>
+<path d="M96 250C140 190 190 330 300 312S430 260 470 288C400 360 170 360 96 250Z" fill="#2f8f4e"/><path d="M130 180C190 120 250 150 330 130S430 150 450 180C360 200 220 220 130 180Z" fill="#3fa85f"/>
+<path d="M108 224C150 146 290 128 384 206L452 158C446 200 446 238 458 284L384 240C290 316 150 300 108 224Z" fill="url(#g)"/>
+<path d="M108 224C150 300 290 316 384 240L458 284C450 262 447 244 446 228L384 226C300 280 180 276 108 224Z" fill="#7d3212" opacity=".45"/>
+<path d="M210 160C250 126 300 134 326 166Z" fill="#c46a26"/><g stroke="#5c220c" stroke-width="7" stroke-linecap="round" fill="none"><path d="M212 184l-22 74M256 176l-22 92M300 180l-20 86M340 196l-14 54"/></g>
+<path d="M172 178c14 26 14 62 0 88" stroke="#7d3212" stroke-width="5" fill="none"/><circle cx="142" cy="212" r="9" fill="#fff"/><circle cx="141" cy="212" r="5" fill="#2a1108"/>
+<g><circle cx="404" cy="318" r="35" fill="#6aa81e"/><circle cx="404" cy="318" r="29" fill="#e9f4a6"/><g stroke="#a9c93c" stroke-width="4"><path d="M404 291v54M377 318h54M385 299l38 38M423 299l-38 38"/></g></g>
+<g fill="#d9381e"><circle cx="196" cy="326" r="15"/><circle cx="228" cy="338" r="12"/><circle cx="372" cy="122" r="13"/></g><g fill="#fff" opacity=".6"><circle cx="191" cy="321" r="4"/><circle cx="224" cy="334" r="3"/><circle cx="368" cy="118" r="4"/></g></svg></div></section>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}.tabs button{min-height:44px;padding:0 18px;border:2px solid var(--rio);border-radius:8px;background:#fff;color:var(--rio);font:700 16px Figtree,sans-serif;cursor:pointer}.tabs [aria-pressed=true]{background:var(--rio);color:#fff}
+.menu{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}.dish{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:18px 0;border-bottom:1px solid #cfdcd8}.dish p{margin:0;color:#46605a}.dish strong{display:block;margin-top:6px}
+.q{display:flex;align-items:center;gap:6px;align-self:center}.q button{width:44px;height:44px;border-radius:8px;border:0;background:var(--tuc);font:700 22px Figtree,sans-serif;color:var(--ink);cursor:pointer}.q span{min-width:26px;text-align:center;font-weight:700}
+.cart{background:var(--rio);color:#fff;padding:24px;border-radius:12px;position:sticky;top:84px}.cart ul{list-style:none;padding:0;margin:14px 0}.cart li{display:flex;justify-content:space-between;gap:12px;padding:6px 0}.cart .t{display:flex;justify-content:space-between;font-size:22px;font-weight:700;border-top:1px solid #ffffff55;padding:14px 0}.cart label{display:block;font-weight:600;margin-bottom:14px}.cart select{width:100%;min-height:46px;margin-top:6px;font:16px Figtree,sans-serif;padding:0 10px;border:0;border-radius:8px;background:#fff;color:var(--ink)}.cart .btn{width:100%}
+.obs{font-size:14px;color:#46605a}@media(max-width:860px){.menu{grid-template-columns:1fr;gap:28px}.cart{position:static}}
+</style>
+<section class="band" id="cardapio"><div class="in"><h2>Escolha e envie seu pedido</h2><p class="obs">Pratos e preços de exemplo.</p><div class="tabs" id="tabs"></div><div class="menu"><div id="list"></div>
+<aside class="cart" aria-live="polite"><h3>Seu pedido</h3><ul id="items"></ul><div class="t"><span>Total</span><span id="total"></span></div><label>Como você quer receber?<select id="modo"><option>Retirar no local</option><option>Entrega</option><option>Comer no restaurante</option></select></label><a class="btn" id="send" href="#cardapio">Enviar pelo WhatsApp</a></aside></div></div></section>
+<style>
+.casa{background:var(--rio);color:#fff}.casa .in{display:grid;grid-template-columns:1fr 1fr;gap:48px}.casa dl{margin:0}.casa dt{font:400 24px Caprasimo,serif;color:var(--tuc)}.casa dd{margin:4px 0 22px}@media(max-width:700px){.casa .in{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="band casa" id="casa"><div class="in"><div><h2>Comida de casa, com vista para a água</h2><p>O fogo é aceso cedo e o peixe só vai para a grelha depois do seu pedido. Por isso ele chega à mesa quente e no ponto.</p></div><dl><dt>Brasa de verdade</dt><dd>Peixe assado no carvão, com tempero simples.</dd><dt>Acompanhamento completo</dt><dd>Baião, vinagrete e farinha acompanham os peixes.</dd><dt>Espaço para a família</dt><dd>Mesas grandes. Para grupos, reserve pelo WhatsApp.</dd></dl></div></section>
+<style>
+.vis .in{display:grid;grid-template-columns:1fr 1fr;gap:48px}.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #cfdcd8}footer{background:var(--ink);color:#fff;padding:28px 0}footer p{margin:0;max-width:none}footer a{color:var(--tuc)}@media(max-width:700px){.vis .in{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="band vis" id="visite"><div class="in"><div><h2>Venha almoçar</h2><p>Rua do Exemplo, 100, Manaus, AM</p><a class="btn wa" data-m="Quero reservar uma mesa." href="#visite">Reservar uma mesa</a></div><div><div class="row"><b>Terça a sexta</b><span>11h às 15h</span></div><div class="row"><b>Sábado e domingo</b><span>11h às 17h</span></div><div class="row"><b>Segunda</b><span>Fechado</span></div></div></div></section>
+<footer><div class="in"><p>Restaurante fictício, criado como demonstração. Site por <a href="https://alexmagno44.github.io/magno-digital/">Magno Digital</a>, WhatsApp (92) 99445-0316.</p></div></footer>
+<script>{
+// Troque o número e os pratos para adaptar a um cliente real
+const FONE='5592994450316',DEMO='[Teste do site de exemplo: restaurante] ';
+const M=[['Peixes','Tambaqui na brasa','Costela assada, baião, vinagrete e farinha',58],['Peixes','Pirarucu grelhado','Filé alto com purê de banana-pacovã',64],['Peixes','Jaraqui frito','Dois peixes crocantes, arroz e feijão',36],['Entradas','Bolinho de pirarucu','Oito unidades com molho de pimenta',32],['Entradas','Caldo de peixe','Caneca com cheiro-verde e farinha',16],['Bebidas','Suco de cupuaçu','Copo de 500 ml',14],['Bebidas','Suco de taperebá','Copo de 500 ml',14],['Sobremesas','Creme de cupuaçu','Com castanha ralada',18]];
+const $=i=>document.getElementById(i),R=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),url=t=>'https://wa.me/'+FONE+'?text='+encodeURIComponent(DEMO+t);
+const q=M.map(()=>0);q[0]=1;q[5]=2;let cat='Todos';
+function draw(){
+ $('tabs').innerHTML=['Todos',...new Set(M.map(m=>m[0]))].map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+ $('list').innerHTML=M.map((m,i)=>cat==='Todos'||m[0]===cat?`<div class="dish"><div><h3>${m[1]}</h3><p>${m[2]}</p><strong>${R(m[3])}</strong></div><div class="q"><button data-i="${i}" data-d="-1" aria-label="Tirar ${m[1]}">−</button><span>${q[i]}</span><button data-i="${i}" data-d="1" aria-label="Adicionar ${m[1]}">+</button></div></div>`:'').join('');
+ const s=M.map((m,i)=>[m,q[i]]).filter(x=>x[1]),t=s.reduce((a,[m,n])=>a+m[3]*n,0);
+ $('items').innerHTML=s.map(([m,n])=>`<li><span>${n}x ${m[1]}</span><span>${R(m[3]*n)}</span></li>`).join('')||'<li>Adicione um prato para começar.</li>';
+ $('total').textContent=R(t);
+ $('send').href=s.length?url('Olá! Meu pedido:\n'+s.map(([m,n])=>`${n}x ${m[1]}`).join('\n')+`\nTotal: ${R(t)}\n${$('modo').value}`):'#cardapio';
+}
+$('tabs').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;draw();document.querySelector(`[data-c="${c}"]`).focus()}};
+$('list').onclick=e=>{const{i,d}=e.target.dataset;if(i){q[i]=Math.max(0,q[i]+ +d);draw();document.querySelector(`[data-i="${i}"][data-d="${d}"]`).focus()}};
+$('modo').onchange=draw;document.querySelectorAll('.wa').forEach(a=>a.href=url(a.dataset.m));draw();
+}</script>
+</body></html>

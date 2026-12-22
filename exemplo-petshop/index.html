@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet shop Patinha Feliz</title>
+<meta name="claude:search" content="Site de exemplo de um pet shop fictício com banho e tosa. O visitante escolhe porte, serviço, dia e horário, vê o preço e pede o agendamento pelo WhatsApp. Visual azul-piscina, rosa e branco, com ilustração de cachorro na banheira.">
+<meta name="description" content="Banho e tosa com hora marcada. Escolha o serviço e agende pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--agua:#19b5c9;--fundo:#063b4a;--rosa:#ff5d7d;--ink:#0a2a33}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:800 clamp(34px,5vw,52px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 16px;text-wrap:balance}h3{font:700 23px/1.2 "Baloo 2",sans-serif;margin:0 0 4px}p{margin:0 0 16px;max-width:60ch}
+.in{max-width:1180px;margin:auto;padding:0 20px}.band{padding:clamp(48px,7vw,88px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:25px;background:var(--fundo);color:#fff;font-weight:700;text-decoration:none}
+:focus-visible{outline:3px solid #ff5d7d;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{background:#fff;position:sticky;top:0;z-index:5}header .in{display:flex;align-items:center;gap:22px;min-height:64px}header b{font:800 23px "Baloo 2",sans-serif;margin-right:auto}header a{color:var(--ink);font-weight:700;text-decoration:none;padding:12px 0}@media(max-width:560px){header a.x{display:none}}
+</style>
+<header><div class="in"><b>Patinha Feliz</b><a class="x" href="#servicos">Serviços</a><a class="x" href="#duvidas">Dúvidas</a><a href="#agendar">Agendar</a></div></header>
+<style>
+.hero{background:var(--agua);overflow:hidden}.hero .in{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:end}.hero .tx{align-self:center;padding:40px 0}.hero p{font-size:18px}.hero svg{display:block;width:100%}@media(max-width:700px){.hero .in{grid-template-columns:1fr}.hero .tx{padding:32px 0 0}.hero svg{max-width:440px;margin:auto}}
+</style>
+<section class="hero"><div class="in"><div class="tx"><h1>Banho bom deixa o rabo abanando</h1><p>Banho e tosa com hora marcada, para o seu pet não ficar esperando.</p><a class="btn" href="#agendar">Escolher um horário</a></div>
+<svg viewBox="0 0 560 430" role="img" aria-label="Cachorro tomando banho em uma banheira cheia de espuma">
+<circle cx="300" cy="210" r="200" fill="#5fd0dd"/><g fill="#fff" opacity=".55"><circle cx="90" cy="120" r="22"/><circle cx="132" cy="70" r="12"/><circle cx="484" cy="96" r="26"/><circle cx="450" cy="44" r="11"/></g>
+<path d="M190 300C180 210 220 160 300 160S420 210 410 300Z" fill="#c9803f"/><path d="M350 168C400 190 418 240 410 300H360C378 250 374 205 350 168Z" fill="#a8632a"/>
+<ellipse cx="300" cy="150" rx="92" ry="84" fill="#dc9550"/><path d="M340 76C392 92 404 160 372 208 352 226 334 232 310 234 366 196 370 120 340 76Z" fill="#c07a38"/>
+<path d="M222 96C176 84 152 130 166 186 176 214 206 200 214 172Z" fill="#7b431b"/><path d="M378 96C424 84 448 130 434 186 424 214 394 200 386 172Z" fill="#67350f"/>
+<ellipse cx="300" cy="184" rx="50" ry="38" fill="#fbe6cb"/><ellipse cx="300" cy="166" rx="19" ry="13" fill="#2a1710"/><ellipse cx="294" cy="162" rx="6" ry="3" fill="#fff" opacity=".6"/><path d="M300 179v12M276 190q12 14 24 1 12 13 24-1" stroke="#2a1710" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M287 200q13 9 26 0v14q-13 16-26 0Z" fill="#ff5d7d"/>
+<g fill="#2a1710"><circle cx="262" cy="138" r="11"/><circle cx="338" cy="138" r="11"/></g><g fill="#fff"><circle cx="258" cy="134" r="4"/><circle cx="334" cy="134" r="4"/><circle cx="270" cy="72" r="24"/><circle cx="302" cy="58" r="30"/><circle cx="334" cy="74" r="22"/></g><path d="M282 50a24 24 0 0 1 26-10" stroke="#b9ecf2" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g fill="#fff"><circle cx="130" cy="292" r="34"/><circle cx="182" cy="276" r="38"/><circle cx="240" cy="286" r="34"/><circle cx="296" cy="276" r="36"/><circle cx="352" cy="286" r="36"/><circle cx="410" cy="274" r="40"/><circle cx="466" cy="292" r="32"/></g><g fill="#d5f3f7"><circle cx="196" cy="290" r="15"/><circle cx="366" cy="292" r="17"/><circle cx="448" cy="296" r="12"/></g>
+<path d="M92 300H508C506 372 466 414 410 414H190C134 414 94 372 92 300Z" fill="#ff5d7d"/><path d="M430 300H508C506 372 466 414 410 414H350C404 404 430 360 430 300Z" fill="#de3f61"/><rect x="78" y="290" width="444" height="22" rx="11" fill="#ff8ba3"/><path d="M126 334c4 24 14 42 30 54" stroke="#ffb3c2" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M178 412l-12 18h28l8-18zM398 412l8 18h28l-12-18z" fill="#063b4a"/></svg></div></section>
+<style>
+.sv .g{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}.sv article{padding:20px 0;border-bottom:2px solid #d5eef2;display:grid;grid-template-columns:1fr auto;gap:4px 18px}.sv article p{margin:0;grid-column:1}.sv strong{font:700 21px "Baloo 2",sans-serif;color:#c02648;grid-row:1;grid-column:2}.obs{font-size:14px;color:#3f626b}@media(max-width:700px){.sv .g{grid-template-columns:1fr}}
+</style>
+<section class="band sv" id="servicos"><div class="in"><h2>O que fazemos pelo seu pet</h2><p class="obs">Serviços e preços de exemplo, para porte pequeno.</p><div class="g" id="sv"></div></div></section>
+<style>
+.ag{background:var(--fundo);color:#fff}.ag .in{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}fieldset{border:0;padding:0;margin:0 0 22px}legend{font-weight:700;padding:0;margin-bottom:8px}.op{display:flex;flex-wrap:wrap;gap:8px}.op label{position:relative}.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.op span{display:flex;align-items:center;min-height:46px;padding:0 18px;border-radius:23px;background:#0e5568;font-weight:600}.op input:checked+span{background:#fff;color:var(--ink)}.op input:focus-visible+span{outline:3px solid #ff5d7d;outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two label{font-weight:700}.two input{display:block;width:100%;min-height:48px;margin-top:8px;border:0;border-radius:10px;padding:0 12px;font:16px "Nunito Sans",sans-serif;background:#fff;color:var(--ink)}
+.res{background:#fff;color:var(--ink);border-radius:20px;padding:26px}.res output{display:block;font:800 48px/1 "Baloo 2",sans-serif;margin:12px 0}.res .btn{width:100%;background:#c02648}@media(max-width:860px){.ag .in{grid-template-columns:1fr;gap:20px}}@media(max-width:440px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band ag" id="agendar"><div class="in"><form id="f"><h2>Agende em menos de um minuto</h2>
+<fieldset><legend>Porte</legend><div class="op" id="porte"></div></fieldset><fieldset><legend>Serviço</legend><div class="op" id="serv"></div></fieldset><fieldset><legend>Horário</legend><div class="op" id="hora"></div></fieldset>
+<div class="two"><label for="dia">Dia<input type="date" id="dia"></label><label for="pet">Nome do pet<input id="pet" autocomplete="off" placeholder="Ex.: Mel"></label></div></form>
+<aside class="res" aria-live="polite"><h3 id="rs"></h3><output id="pr"></output><p id="rd"></p><a class="btn" id="go" href="#agendar">Pedir este horário</a><p class="obs" style="margin:14px 0 0">O horário só vale depois da confirmação no WhatsApp.</p></aside></div></section>
+<style>
+.du details{border-bottom:2px solid #d5eef2}.du summary{min-height:60px;display:flex;align-items:center;font:700 20px "Baloo 2",sans-serif;cursor:pointer}.lo{background:var(--agua)}.lo .in{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.lo p{font-size:18px;margin:0 0 8px}footer{background:var(--fundo);color:#fff;padding:28px 0}footer p{margin:0;max-width:none}footer a{color:#7fe3ef}@media(max-width:700px){.lo .in{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="band du" id="duvidas"><div class="in"><h2>Antes de trazer seu pet</h2><details open><summary>Preciso levar alguma coisa?</summary><p>Traga a guia ou a caixa de transporte e a carteira de vacinação. Se ele usa xampu especial, pode trazer também.</p></details><details><summary>Quanto tempo demora?</summary><p>Depende do porte, da pelagem e do serviço. Avisamos no WhatsApp quando ele estiver pronto.</p></details><details><summary>Meu pet tem medo de banho. E agora?</summary><p>Conte isso ao agendar. Assim podemos reservar um horário mais calmo.</p></details></div></section>
+<section class="band lo"><div class="in"><h2 style="margin:0">Estamos pertinho de você</h2><div><p><b>Rua do Exemplo, 200, Manaus, AM</b></p><p>Segunda a sábado, das 8h às 18h</p></div></div></section>
+<footer><div class="in"><p>Pet shop fictício, criado como demonstração. Site por <a href="https://alexmagno44.github.io/magno-digital/">Magno Digital</a>, WhatsApp (92) 99445-0316.</p></div></footer>
+<script>{
+// Troque o número, os serviços e os preços para adaptar a um cliente real
+const FONE='5592994450316',DEMO='[Teste do site de exemplo: pet shop] ';
+const S=[['Banho','Com secagem, escovação e perfume suave',50],['Banho e tosa higiênica','Banho completo e aparo nas áreas de higiene',70],['Banho e tosa completa','Corte de acordo com a raça ou do jeito que você gosta',95],['Corte de unhas','Rápido e feito com cuidado',20]],P=[['Pequeno',1],['Médio',1.3],['Grande',1.7]],H=['8h','10h','14h','16h'];
+const $=i=>document.getElementById(i),R=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+$('sv').innerHTML=S.map(s=>`<article><h3>${s[0]}</h3><p>${s[1]}</p><strong>${R(s[2])}</strong></article>`).join('');
+const op=(id,a,c)=>$(id).innerHTML=a.map((x,i)=>`<label><input type="radio" id="${id}${i}" name="${id}" value="${i}"${i===c?' checked':''}><span>${x}</span></label>`).join('');
+op('porte',P.map(p=>p[0]),0);op('serv',S.map(s=>s[0]),1);op('hora',H,1);
+const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const d=new Date();$('dia').min=iso(d);d.setDate(d.getDate()+1);if(d.getDay()===0)d.setDate(d.getDate()+1);$('dia').value=iso(d);
+const v=n=>+document.querySelector(`[name=${n}]:checked`).value;
+function up(){const p=P[v('porte')],s=S[v('serv')],h=H[v('hora')],t=Math.round(s[2]*p[1]/5)*5,x=$('dia').value,w=x&&new Date(x+'T12:00'),dom=w&&w.getDay()===0;
+ $('rs').textContent=s[0];$('pr').textContent=R(t);
+ $('rd').textContent=!w?'Escolha um dia.':dom?'Fechamos aos domingos. Escolha outro dia.':`Porte ${p[0].toLowerCase()}, ${w.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}, às ${h}`;
+ $('go').href=w&&!dom?'https://wa.me/'+FONE+'?text='+encodeURIComponent(`${DEMO}Olá! Quero agendar:\n${s[0]}\nPet: ${$('pet').value.trim()||'não informado'}, porte ${p[0].toLowerCase()}\n${w.toLocaleDateString('pt-BR')} às ${h}\nValor: ${R(t)}`):'#agendar';}
+$('f').addEventListener('input',up);$('f').addEventListener('submit',e=>e.preventDefault());up();
+}</script>
+</body></html>
